@@ -1,0 +1,5 @@
+venv/
+.env
+__pycache__/
+*.pyc
+RAG Document Q&A/chroma_db/

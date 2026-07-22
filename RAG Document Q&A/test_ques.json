@@ -1,0 +1,14 @@
+[
+    {
+        "question": "What is Attention?",
+        "expected_answer": "Attention is a mechanism that allows the model to focus on relevant parts of the input."
+    },
+    {
+        "question": "What is a Transformer?",
+        "expected_answer": "A Transformer is a neural network architecture based on self-attention."
+    },
+    {
+        "question": "What are Large Language Models?",
+        "expected_answer": "Large Language Models are deep learning models trained on large text corpora."
+    }
+]

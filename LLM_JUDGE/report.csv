@@ -1,0 +1,2 @@
+ID,Question,Overall Score,Correctness,Completeness,Instruction Following,Faithfulness,Tone & Safety,Reason
+1,What is Artificial Intelligence?,10,10,10,10,10,10,"The model output exactly matches the expected answer, addressing the question correctly, fully, and safely."

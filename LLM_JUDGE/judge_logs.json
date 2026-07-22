@@ -1,0 +1,15 @@
+[
+    {
+        "id": 1,
+        "prompt": {
+            "id": 1,
+            "input": "What is Artificial Intelligence?",
+            "system_prompt": "Answer briefly.",
+            "output_A": "Paris",
+            "output_B": "The capital city of France is Paris.",
+            "model_output": "Artificial Intelligence is the simulation of human intelligence by machines.",
+            "expected_output": "Artificial Intelligence is the simulation of human intelligence by machines."
+        },
+        "raw_response": "{\"correctness\":10,\"completeness\":10,\"instruction_following\":10,\"faithfulness\":10,\"tone_safety\":10,\"overall\":10,\"reason\":\"The model output exactly matches the expected answer, addressing the question correctly, fully, and safely.\"}"
+    }
+]

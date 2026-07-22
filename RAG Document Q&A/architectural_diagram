@@ -1,0 +1,29 @@
+          PDF Documents
+                │
+                ▼
+     PDF Loader (PyPDFLoader)
+                │
+                ▼
+    Text Chunking (1000, 200)
+                │
+                ▼
+ HuggingFace Embeddings
+ (all-MiniLM-L6-v2)
+                │
+                ▼
+     ChromaDB Vector Store
+                │
+                ▼
+      Top-K Retrieval (k=5)
+                │
+                ▼
+      Groq LLM (GPT-OSS-20B)
+                │
+                ▼
+  Grounded Answer + Citations
+
+
+  If no relevant chunks are retrieved
+        ↓
+Return:
+"I couldn't find this information in the provided documents."

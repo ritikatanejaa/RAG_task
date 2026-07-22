@@ -1,0 +1,2 @@
+ID,Winner (A→B),Winner (B→A),Score A,Score B,Flip,Reason
+1,B,A,0,0,True,"Both answers are incorrect and irrelevant to the question. They do not describe AI. B is slightly more detailed but still fails to address the question, so neither answer scores."
